@@ -1,7 +1,7 @@
 
-/* Цели Яндекс Метрики (счётчик 114694941). Счётчика может не быть — тогда
+/* Цели Яндекс Метрики. Счётчик для serttech.ru ещё не создан (METRIKA_ID = null) — тогда
    просто ничего не делаем. События: lead (заявка), phone (звонок), telegram. */
-const METRIKA_ID = 114694941;
+const METRIKA_ID = null;
 const metrikaGoal = (name) => {
   if (typeof window.ym !== 'function') return;
   try { window.ym(METRIKA_ID, 'reachGoal', name); } catch (e) { /* счётчик ещё не загрузился */ }

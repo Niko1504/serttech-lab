@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /a/
 
-Sitemap: https://moscontract.com/sitemap.xml
+Sitemap: https://serttech.ru/sitemap.xml
