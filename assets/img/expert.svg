@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <rect x="0" y="0" width="480" height="560" fill="rgba(126,166,255,.06)"/>
+  <!-- фигура -->
+  <circle cx="240" cy="170" r="52" stroke="#c7d7ff" stroke-width="2.4"/>
+  <path d="M196 160 q10 -26 44 -26 q34 0 44 26" stroke="#c7d7ff" stroke-width="2.4"/>
+  <path d="M154 300 q40 -60 86 -60 q46 0 86 60 l14 200 h-200 Z" fill="rgba(126,166,255,.10)" stroke="#c7d7ff" stroke-width="2.4"/>
+  <path d="M240 240 V300" stroke="#c7d7ff" stroke-width="1.8"/>
+  <!-- лацканы -->
+  <path d="M212 300 q28 16 56 0" stroke="#7ea6ff" stroke-width="1.6"/>
+  <!-- бейдж -->
+  <rect x="258" y="258" width="34" height="46" rx="4" fill="#ffffff" stroke="#7ea6ff" stroke-width="1.8"/>
+  <circle cx="275" cy="272" r="7" stroke="#7ea6ff" stroke-width="1.6"/>
+  <path d="M265 290 h20 M265 296 h14" stroke="#b9c6e6" stroke-width="1.6"/>
+  <!-- папка в руке -->
+  <path d="M138 360 h84 v56 a8 8 0 0 1 -8 8 h-68 a8 8 0 0 1 -8 -8 Z" fill="rgba(255,255,255,.95)" stroke="#7ea6ff" stroke-width="2"/>
+  <path d="M138 372 h84 M150 356 v4" stroke="#7ea6ff" stroke-width="1.8"/>
+  <path d="M150 388 h60 M150 400 h44" stroke="#b9c6e6" stroke-width="1.8"/>
+  <circle cx="200" cy="400" r="12" stroke="#e05a4e" stroke-width="1.8"/>
+  <!-- столешница -->
+  <path d="M60 470 H420" stroke="#7ea6ff" stroke-width="2"/>
+  <!-- штамп и документ на столе -->
+  <rect x="290" y="492" width="110" height="52" rx="4" fill="#ffffff" stroke="#c7d7ff" stroke-width="1.8"/>
+  <path d="M302 508 h72 M302 520 h56" stroke="#b9c6e6" stroke-width="1.6"/>
+  <circle cx="380" cy="528" r="11" stroke="#e05a4e" stroke-width="1.8"/>
+  <!-- фон-линии -->
+  <path d="M40 80 H440" stroke="rgba(126,166,255,.3)" stroke-width="1.2"/>
+  <path d="M60 480 H420" stroke="rgba(126,166,255,.3)" stroke-width="1.2"/>
+</svg>

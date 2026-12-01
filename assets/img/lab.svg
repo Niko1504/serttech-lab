@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="none">
+  <!-- стол-верстак -->
+  <path d="M60 400 H660" stroke="#7ea6ff" stroke-width="2"/>
+  <path d="M90 400 V470 M630 400 V470" stroke="#7ea6ff" stroke-width="2"/>
+  <!-- инженер -->
+  <circle cx="300" cy="180" r="34" stroke="#c7d7ff" stroke-width="2.2"/>
+  <path d="M266 172 q8 -18 34 -18 q26 0 34 18" stroke="#c7d7ff" stroke-width="2.2"/>
+  <!-- корпус и халат -->
+  <path d="M258 236 q42 -26 84 0 l20 158 q-62 14 -124 0 Z" fill="rgba(126,166,255,.10)" stroke="#c7d7ff" stroke-width="2.2"/>
+  
+  <path d="M272 300 q28 14 56 0" stroke="#7ea6ff" stroke-width="1.6"/>
+  <!-- руки к прибору -->
+  <path d="M262 268 Q232 292 226 316" stroke="#c7d7ff" stroke-width="2.2"/>
+  <path d="M338 268 Q368 292 374 316" stroke="#c7d7ff" stroke-width="2.2"/>
+  <!-- прибор с осциллограммой -->
+  <rect x="150" y="316" width="150" height="84" rx="6" fill="rgba(126,166,255,.12)" stroke="#7ea6ff" stroke-width="2"/>
+  <rect x="164" y="330" width="86" height="44" rx="3" fill="rgba(10,31,78,.6)" stroke="#7ea6ff" stroke-width="1.6"/>
+  <path d="M168 352 q10 -18 20 0 q10 18 20 0 q10 -18 20 0 q8 14 18 0" stroke="#b8ccff" stroke-width="1.8"/>
+  <circle cx="282" cy="342" r="5" stroke="#9fb9ff" stroke-width="1.6"/>
+  <circle cx="282" cy="362" r="5" stroke="#9fb9ff" stroke-width="1.6"/>
+  <path d="M164 386 h122" stroke="#7ea6ff" stroke-width="1.2"/>
+  <!-- образцы на столе -->
+  <path d="M395 352 v48 a10 10 0 0 0 20 0 v-48 Z" fill="rgba(126,166,255,.10)" stroke="#c7d7ff" stroke-width="1.8"/>
+  <path d="M425 342 v58 a10 10 0 0 0 20 0 v-58 Z" fill="rgba(126,166,255,.10)" stroke="#c7d7ff" stroke-width="1.8"/>
+  <path d="M448 330 h-16 M418 330 h-16" stroke="#c7d7ff" stroke-width="1.6"/>
+  <!-- документ со штампом -->
+  <rect x="480" y="300" width="130" height="100" rx="4" fill="rgba(255,255,255,.96)" stroke="#c7d7ff" stroke-width="2"/>
+  <path d="M496 322 h84 M496 338 h98 M496 354 h72" stroke="#b9c6e6" stroke-width="2"/>
+  <circle cx="578" cy="378" r="16" stroke="#e8908a" stroke-width="2"/>
+  <path d="M570 378 l6 6 l11 -12" stroke="#e8908a" stroke-width="2.2"/>
+  <!-- лампа -->
+  <path d="M560 140 q40 -30 80 0 l-14 26 h-52 Z" fill="rgba(126,166,255,.10)" stroke="#7ea6ff" stroke-width="2"/>
+  <path d="M600 166 V210" stroke="#7ea6ff" stroke-width="2"/>
+  <path d="M600 210 L520 296 M600 210 L660 296" stroke="#7ea6ff" stroke-width="1.4"/>
+  <!-- полка с папками -->
+  <path d="M100 120 H240" stroke="#7ea6ff" stroke-width="2"/><path d="M100 210 H240" stroke="rgba(126,166,255,.55)" stroke-width="2"/>
+  <rect x="112" y="140" width="30" height="70" rx="3" stroke="#9fb9ff" stroke-width="1.8"/>
+  <rect x="150" y="150" width="30" height="60" rx="3" stroke="#9fb9ff" stroke-width="1.8"/>
+  <rect x="188" y="136" width="30" height="74" rx="3" stroke="#9fb9ff" stroke-width="1.8"/>
+  <!-- фон-сетка -->
+  <path d="M0 60 H720 M0 480 H720" stroke="rgba(126,166,255,.25)" stroke-width="1.2"/>
+  <path d="M40 0 V520 M680 0 V520" stroke="rgba(126,166,255,.25)" stroke-width="1.2"/>
+</svg>
