@@ -198,7 +198,7 @@
     });
     els.nav.hidden = state.step === 0;
     els.back.disabled = state.step === 0;
-    els.label.textContent = 'Шаг ' + (state.step + 1) + ' / ' + (QUIZ.steps.length + 1);
+    if (els.label) if (els.label) els.label.textContent = '';
     if (els.summary) els.summary.hidden = true;
     if (els.done) els.done.hidden = true;
     if (els.aside) els.aside.hidden = true;
@@ -210,7 +210,7 @@
     els.why.textContent = 'Пришлём смету, перечень документов и ответ эксперта по вашей задаче.';
     els.opts.innerHTML = '';
     els.nav.hidden = true;
-    els.label.textContent = 'Шаг ' + (QUIZ.steps.length + 1) + ' / ' + (QUIZ.steps.length + 1);
+    if (els.label) if (els.label) els.label.textContent = '';
     if (els.aside) els.aside.hidden = false;
     var fw = quiz.querySelector('[data-quiz-form]');
     if (fw) fw.hidden = false;
