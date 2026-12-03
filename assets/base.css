@@ -122,12 +122,12 @@ section { scroll-margin-top: 96px; }
 .hero {
   color: #fff; padding-block: var(--s9) 0;
   background:
-    linear-gradient(90deg, rgba(4,10,24,.95) 0%, rgba(5,13,30,.9) 46%, rgba(5,13,30,.66) 74%, rgba(5,13,30,.55) 100%),
+    linear-gradient(90deg, rgba(4,10,24,.78) 0%, rgba(5,13,30,.66) 46%, rgba(5,13,30,.42) 74%, rgba(5,13,30,.30) 100%),
     url("img/hero-bg.jpg") center / cover no-repeat;
   background-color: #08142c;
 }
 @media (max-width: 767px) {
-  .hero { background: linear-gradient(180deg, rgba(4,10,24,.9) 0%, rgba(4,10,24,.82) 100%), url("img/hero-bg.jpg") center / cover no-repeat; }
+  .hero { background: linear-gradient(180deg, rgba(4,10,24,.82) 0%, rgba(4,10,24,.7) 100%), url("img/hero-bg.jpg") center / cover no-repeat; }
 }
 .hero__grid { display: grid; grid-template-columns: minmax(0,46rem); gap: var(--s6); align-items: center; }
 .hero__in { max-width: var(--w); margin-inline: auto; padding-inline: 2.5rem; }
@@ -414,3 +414,6 @@ html.js .reveal-scale { opacity: 0; scale: .95; }
 .final .consent { margin-top: var(--s3); display: flex; gap: .6rem; align-items: flex-start; font-size: .8125rem; color: #b9c6e6; }
 .final .consent input { width: auto; accent-color: var(--accent); }
 .final input:focus, .final textarea:focus { outline: none; border-color: #7ea6ff; }
+
+/* читаемость поверх фото: мягкая тень у крупного текста */
+.hero .display, .hero__lead, .hero__band span { text-shadow: 0 2px 18px rgba(3,8,20,.55); }
