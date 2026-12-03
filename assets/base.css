@@ -417,3 +417,4 @@ html.js .reveal-scale { opacity: 0; scale: .95; }
 
 /* читаемость поверх фото: мягкая тень у крупного текста */
 .hero .display, .hero__lead, .hero__band span { text-shadow: 0 2px 18px rgba(3,8,20,.55); }
+.hero__band span, .hero__band a { color: #cfdcff; }
