@@ -75,12 +75,16 @@
       if (ok) {
         ok.hidden = false;
         /* без бэкенда: копируем заявку и открываем Telegram с текстом */
-        var payload = 'Заявка с сайта serttech.ru: ' + phone.value +
-          (form.querySelector('[name=msg]') && form.querySelector('[name=msg]').value
-            ? '. ' + form.querySelector('[name=msg]').value : '');
+        function fv(n) { var el = form.querySelector('[name=' + n + ']'); return el && el.value ? el.value.trim() : ''; }
+        var parts = [];
+        if (fv('name')) parts.push('Имя: ' + fv('name'));
+        parts.push('Телефон: ' + phone.value.trim());
+        if (fv('product')) parts.push('Товар: ' + fv('product'));
+        if (fv('msg')) parts.push('Задача: ' + fv('msg'));
+        var payload = 'Заявка с сайта serttech.ru — ' + parts.join('; ');
         if (navigator.clipboard) navigator.clipboard.writeText(payload).catch(function () {});
         var tg = ok.querySelector('[data-tg]') || ok.querySelector('a');
-        if (tg) tg.href = 'https://t.me/nikolay_hml?text=' + encodeURIComponent(payload);
+        if (tg) tg.href = 'https://t.me/' + (window.LEAD_TG || 'fedorovna_yu') + '?text=' + encodeURIComponent(payload);
         form.hidden = true;
       }
     });

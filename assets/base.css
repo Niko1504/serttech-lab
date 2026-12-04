@@ -431,3 +431,63 @@ html.js .reveal-scale { opacity: 0; scale: .95; }
   white-space: normal; padding-left: 14px; border-left: 1px solid var(--line);
 }
 @media (max-width: 1180px) { .brand__sub { display: none; } }
+
+/* --- контакты и мессенджеры (03.12) */
+.top__tel { font-weight: 600; color: var(--ink); }
+.foot__tel { font-weight: 600; }
+
+.msg-row { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; align-items: center; }
+.msg {
+  display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px 7px 8px;
+  border-radius: 999px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16);
+  color: #e8eeff; text-decoration: none; font-size: 14px; font-weight: 500;
+  transition: border-color .2s var(--ease), box-shadow .2s var(--ease), translate .2s var(--ease), filter .2s var(--ease);
+}
+.msg svg { width: 28px; height: 28px; border-radius: 50%; padding: 3px; box-sizing: border-box; color: #fff; flex: none; }
+.msg--tg svg { background: #229ed9; }
+.msg--wa svg { background: #25d366; }
+.msg__max {
+  width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; flex: none;
+  background: linear-gradient(135deg, #6c5ce7 0%, #b44bff 100%);
+  color: #fff; font-size: 8.5px; font-weight: 800; letter-spacing: .03em;
+}
+.msg:hover { filter: brightness(1.18); border-color: currentColor; translate: 0 -1px; box-shadow: 0 8px 22px rgba(4,12,30,.35); }
+.msg--tg:hover { color: #63c8f5; }
+.msg--wa:hover { color: #5fe79b; }
+.msg--max:hover { color: #c39bff; }
+.msg-row--big .msg { padding: 8px 18px 8px 9px; font-size: 15px; }
+.msg-row--big svg, .msg-row--big .msg__max { width: 32px; height: 32px; }
+
+.lead-simple { background: #f6f8fd; border-block: 1px solid var(--line); padding-block: 80px; }
+.lead-simple__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.lead-simple .display { font-size: clamp(1.75rem, 3vw, 2.5rem); margin: 10px 0 14px; }
+.lead-simple__direct { margin-top: 28px; }
+.lead-simple__tel { display: block; font-family: var(--font-display); font-size: 1.875rem; font-weight: 600; line-height: 1.1; color: var(--ink); text-decoration: none; margin-bottom: 4px; }
+.lead-simple__tel:hover { color: var(--accent-text); }
+.lead-simple .msg { background: #fff; border-color: #dfe5f0; color: #16233d; }
+.lead-simple .msg:hover { border-color: #b9c8ec; box-shadow: 0 10px 24px rgba(13,44,107,.14); filter: none; }
+.lead-simple .msg--tg:hover { color: #0f7fb5; }
+.lead-simple .msg--wa:hover { color: #12924a; }
+.lead-simple .msg--max:hover { color: #6c4bd8; }
+.lead-simple__form { background: #fff; border: 1px solid #e5e7eb; border-radius: 2px; padding: 32px; }
+.lf__row { display: grid; gap: 18px; }
+.lf__row label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.lf__row input {
+  width: 100%; height: 52px; padding: 0 14px; font: inherit; font-size: 15px; color: var(--ink);
+  background: #fff; border: 1px solid #dbe0ea; border-radius: 2px; transition: border-color .2s, box-shadow .2s;
+}
+.lf__row input::placeholder { color: #9aa3b2; }
+.lf__row input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(43,98,245,.14); }
+.lf__foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-top: 22px; flex-wrap: wrap; }
+.lf__foot .consent { font-size: 12.5px; color: var(--muted); }
+@media (max-width: 899px) {
+  .lead-simple__grid { grid-template-columns: 1fr; gap: 28px; }
+  .lead-simple__form { padding: 22px; }
+  .lf__foot .btn { width: 100%; }
+}
+
+/* шапка: на узких экранах контакты не выпирают */
+@media (max-width: 1280px) { .top__tel { display: none; } }
+@media (max-width: 900px) { .top__contact > a[href^="mailto"] { display: none; } }
+
+.top__contact { margin-left: auto; }
