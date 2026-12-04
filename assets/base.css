@@ -517,4 +517,18 @@ html.js .reveal-scale { opacity: 0; scale: .95; }
 
 @media (max-width: 1440px) { .top__mail { display: none; } }
 @media (max-width: 1360px) { .top__call span { display: none; } .top__call { padding: 0 10px; } }
-@media (max-width: 1023px) { .msg-row--icons { display: none; } .top__call { display: none; } }
+@media (max-width: 1023px) {
+  .top__contact { gap: 10px; }
+  .top__call { height: 36px; width: 36px; padding: 0; justify-content: center; border-radius: 50%; }
+  .top__call span { display: none; }
+  .msg--icon { width: 36px; height: 36px; }
+  .msg--icon svg, .msg--icon .msg__max { width: 24px; height: 24px; }
+  .msg--icon .msg__max { font-size: 7px; }
+}
+@media (max-width: 420px) {
+  .top__contact { gap: 6px; }
+  .top__call { height: 34px; width: 34px; }
+  .msg--icon { width: 34px; height: 34px; }
+  .msg--icon svg, .msg--icon .msg__max { width: 22px; height: 22px; }
+  .top__in { padding-inline: 16px; }
+}
